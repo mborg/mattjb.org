@@ -1,10 +1,108 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Matt's site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matt Borg</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: #1a1a1a;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #fff;
+      font-weight: normal;
+      letter-spacing: 0.05em;
+    }
+
+    .split {
+      display: flex;
+      flex: 1;
+    }
+
+    .half {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      text-align: center;
+      padding: 3rem;
+      transition: opacity 0.2s;
+    }
+
+    .half:hover {
+      opacity: 0.85;
+    }
+
+    .fiction {
+      background: #1a1a1a;
+    }
+
+    .academic {
+      background: #f5f0e8;
+    }
+
+    .half h2 {
+      font-size: 2rem;
+      font-weight: normal;
+      margin-bottom: 0.75rem;
+    }
+
+    .fiction h2 {
+      color: #fff;
+    }
+
+    .academic h2 {
+      color: #1a1a1a;
+    }
+
+    .half p {
+      font-size: 0.95rem;
+    }
+
+    .fiction p {
+      color: #999;
+    }
+
+    .academic p {
+      color: #888;
+    }
+  </style>
 </head>
 <body>
-  <h1>Hello!</h1>
-  <p>My website is working.</p>
+
+  <header>
+    <h1>Matt Borg</h1>
+  </header>
+
+  <div class="split">
+    <a href="#" class="half fiction">
+      <h2>Fiction</h2>
+      <p>Novels & short stories</p>
+    </a>
+    <a href="https://www.linkedin.com/in/mattjborg/" class="half academic" target="_blank">
+      <h2>Academic</h2>
+      <p>Research & publications</p>
+    </a>
+  </div>
+
 </body>
 </html>
